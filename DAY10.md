@@ -1,6 +1,6 @@
 zz>
 >
->
+>aw
 >z
 >zw
 zzsda
