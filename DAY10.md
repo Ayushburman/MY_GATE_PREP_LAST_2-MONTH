@@ -1,4 +1,4 @@
-zz>
+zz>s
 >asds
 >awsd
 >zwa
