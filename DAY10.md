@@ -1,7 +1,6 @@
 zz>
 >asd
->aw
->z
+>awsd
 >zw
 zzsda
 dsfd
