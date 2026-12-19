@@ -6,7 +6,6 @@ zzsdas
 dsfdsnnbv
 dfsdf>.>>
 sdfsdf
-s
 sdf
 awd
 awe
