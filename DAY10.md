@@ -3,7 +3,6 @@ zz>s>
 >
 >zwa
 dfs
-s
 a
 asdas
 d
