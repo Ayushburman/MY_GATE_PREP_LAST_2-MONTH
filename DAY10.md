@@ -1,6 +1,6 @@
 zz>s>
 >asds
->awsd
+>aws
 >zwav>
 dsf
 dfsdf>.
