@@ -2,7 +2,6 @@ zz>s>
 >asds
 >aw
 >zwav
-d
 dfsdf>
 sdf
 
