@@ -54,7 +54,7 @@
 
 | | Rule |
 |:-:|------|
-| 🎬 | **The Movie:** *12th Fail (2023)* — the rawest picture of an Indian competitive-exam comeback, burning the boats, and refusing to quit. |
+| 🎬 |
 | 🌙 | **Tonight:** Close all screens. Sleep by **11:30 PM**. Wake on time. |
 | 🍿 | **Day 1 Evening (6:00 – 8:30 PM):** Watch it **once** — your formal goodbye to entertainment. |
 | 🕶️ | **When credits roll:** Go completely dark until the exam is over. |
