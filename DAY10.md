@@ -320,5 +320,5 @@ Unwind from the bottom to the top. This is **Kadane's maximum-suffix-sum recurre
 >qqqqqqq
 qqqqqqq
 qqqqq
-qqqq
+qqq
 q
