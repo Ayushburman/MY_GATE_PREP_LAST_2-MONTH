@@ -316,6 +316,6 @@ Unwind from the bottom to the top. This is **Kadane's maximum-suffix-sum recurre
 ![Made for](https://img.shields.io/badge/Made%20for-GATE%20CSE%202027-00e676?style=flat-square&labelColor=0d1117)
 
 </div>
->>>>>>
+>>>>>>q
 >
 q
