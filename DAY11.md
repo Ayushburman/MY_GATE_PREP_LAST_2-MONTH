@@ -3,5 +3,5 @@ wwwwww
 wwwwwwwwwwww
 wwwwwwww
 www
-w
+ww
 ww
