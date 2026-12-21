@@ -1,6 +1,6 @@
 ww
 ww
 ww
-w
+ww
 w
 ww
