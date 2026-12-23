@@ -5,5 +5,5 @@ hhwww
 ewwe
 eesewww
 wwww
-ww
+www
 3w
