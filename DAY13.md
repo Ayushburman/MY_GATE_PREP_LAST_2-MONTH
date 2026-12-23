@@ -1,9 +1,1 @@
-hhw
-hhhwww
-hh
-hhwwww
-ewwe
-eesewwwww
-wwwwww
-www
-3w
+>
