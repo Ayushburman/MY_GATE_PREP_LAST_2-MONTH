@@ -4,6 +4,6 @@ hh
 hhwww
 ewwe
 eesewww
-www
+wwww
 ww
 3
