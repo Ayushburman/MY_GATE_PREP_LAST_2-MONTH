@@ -1,8 +1,7 @@
 hhw
 hhhww
 hh
-hhw
-hwwwww
+hhww
 ewwe
 eesewww
 www
