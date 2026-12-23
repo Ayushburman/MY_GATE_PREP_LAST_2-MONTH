@@ -4,6 +4,6 @@ hh
 hhwww
 ewwe
 eesewww
-wwww
+wwwww
 www
 3w
