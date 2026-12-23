@@ -5,6 +5,6 @@ hhw
 hwwwww
 ewwe
 eesewww
-ww
+www
 w
 3
