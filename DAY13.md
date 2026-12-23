@@ -2,7 +2,7 @@ hh
 hhhw
 hh
 hhw
-h
+hw
 ew
 eew 
 ee
