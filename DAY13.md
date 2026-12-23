@@ -1,9 +1,9 @@
 hh
-hhh
+hhhw
 hh
 hhw
 h
 e
-ee
+eew 
 ee
 w
