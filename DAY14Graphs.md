@@ -1,7 +1,6 @@
 ww
 aw
-w
-w
+ww
 w
 w
 w
