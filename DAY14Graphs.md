@@ -2,4 +2,4 @@
 w
 ww
 w
-ww
+w
