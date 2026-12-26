@@ -1,7 +1,7 @@
 www
 aw
 ww
-www
+ww
 w
 ww
 w
