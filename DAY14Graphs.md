@@ -3,6 +3,6 @@ w
 ww
 w
 www
-ww
+w
 ww
 w
