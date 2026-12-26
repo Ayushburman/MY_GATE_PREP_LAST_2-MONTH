@@ -4,7 +4,7 @@ ww
 www
 w
 ww
-ww
+w
 ww
 www
 ww
