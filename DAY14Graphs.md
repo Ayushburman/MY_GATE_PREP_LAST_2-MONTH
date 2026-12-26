@@ -2,7 +2,7 @@ www
 aw
 ww
 ww
-w
+
 ww
 w
 ww
