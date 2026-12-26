@@ -1,6 +1,6 @@
 www
 aw
-ww
+w
 ww
 
 ww
