@@ -3,7 +3,7 @@ a
 w
 w
 
-ww
+w
 
 ww
 www
