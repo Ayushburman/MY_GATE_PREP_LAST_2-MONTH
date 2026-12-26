@@ -1,4 +1,4 @@
-wwww
+www
 aww
 www
 www
