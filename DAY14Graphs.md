@@ -2,6 +2,6 @@
 w
 ww
 w
-www
+ww
 w
 w
