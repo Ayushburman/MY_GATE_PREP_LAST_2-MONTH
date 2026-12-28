@@ -1,7 +1,7 @@
 qq
 a>a
 a
-a>
+a>s
 aa
 a>q
 aqq
