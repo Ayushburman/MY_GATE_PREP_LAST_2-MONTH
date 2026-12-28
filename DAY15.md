@@ -1,7 +1,7 @@
 qq
 a>a
 aww
-a>sww
+a>swww
 aaww
 a>qwwww
 aqqswww
