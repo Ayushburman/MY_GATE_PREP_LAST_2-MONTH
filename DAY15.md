@@ -3,7 +3,7 @@ a>a
 aww
 a>swww
 aaww
-a>qwwww
+a>qwwwww
 aqqswwww
 a>s
 aaqss
