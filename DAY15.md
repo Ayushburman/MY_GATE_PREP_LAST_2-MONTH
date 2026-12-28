@@ -4,8 +4,7 @@ aw
 a>sw
 aa
 a>q
-aqqs
-aaxs
+aqqsw
 a>s
 aaqss
 qs
