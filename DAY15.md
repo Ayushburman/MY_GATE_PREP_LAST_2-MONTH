@@ -2,7 +2,7 @@ qq
 a>a
 aw
 a>sw
-aa
+aaw
 a>qww
 aqqswww
 a>s
