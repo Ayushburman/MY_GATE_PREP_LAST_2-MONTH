@@ -6,7 +6,7 @@ aa
 a>q
 aqqs
 aax
-a>
+a>s
 aaqss
 qs
 2
