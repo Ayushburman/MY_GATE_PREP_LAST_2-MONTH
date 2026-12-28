@@ -8,7 +8,7 @@ aqqs
 aax
 a>
 aaqss
-q
+qs
 2
 qs
 qqq
