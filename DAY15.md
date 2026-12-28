@@ -7,7 +7,7 @@ a>q
 aqq
 aax
 a>
-aaq
+aaqs
 >
 q
 2
