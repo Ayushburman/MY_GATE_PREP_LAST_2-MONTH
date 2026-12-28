@@ -5,7 +5,7 @@ a>s
 aa
 a>q
 aqqs
-aax
+aaxs
 a>s
 aaqss
 qs
