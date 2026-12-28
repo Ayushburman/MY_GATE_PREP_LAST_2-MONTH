@@ -1,6 +1,6 @@
 qq
 a>a
-a
+aw
 a>sw
 aa
 a>q
