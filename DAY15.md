@@ -1,6 +1,6 @@
 qq
 a>a
-aw
+aww
 a>sw
 aaw
 a>qwww
