@@ -1,5 +1,5 @@
 
-Check using the rig
+Check using the r
 Check using the right sid
 Check using the right sid
 Check using the right sid
