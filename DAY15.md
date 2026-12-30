@@ -1,6 +1,6 @@
 
 
-Check using the right s
+Check using the rig
 Check using the right sid
 Check using the right sid
 Check using the right sid
