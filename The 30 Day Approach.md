@@ -9,3 +9,6 @@ i can score decet marks in some subjects like dsa ,c cn ,os
 but some subjects were also a midway breaker fo me 
 
 so herem what i am doing
+
+> one shot
+> 
