@@ -11,5 +11,6 @@ but some subjects were also a midway breaker fo me
 so herem what i am doing
 
 > one shot
-> revise
-> blind fold practice of questions 
+>> revise
+>>> blind fold practice of questions
+>>>> mock
