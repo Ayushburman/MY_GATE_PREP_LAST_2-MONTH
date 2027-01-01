@@ -11,4 +11,4 @@ but some subjects were also a midway breaker fo me
 so herem what i am doing
 
 > one shot
-> 
+> revise
