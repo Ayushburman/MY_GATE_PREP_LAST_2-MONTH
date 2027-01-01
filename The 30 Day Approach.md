@@ -12,3 +12,4 @@ so herem what i am doing
 
 > one shot
 > revise
+> blind fold practice of questions 
