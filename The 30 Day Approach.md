@@ -16,3 +16,4 @@ so herem what i am doing
 >>>> mock
 
 *** Phele 3-4 din aptitude khatma karenge 
+*** uske baad one shot 
