@@ -19,3 +19,4 @@ so herem what i am doing
 *** uske baad one shot 
 *** uske baad single sheet of every topic 
 *** uss single sheet ko revise with 100 pyq per days
+*** test + mock on weekends
