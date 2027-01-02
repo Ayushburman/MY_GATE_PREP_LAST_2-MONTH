@@ -17,3 +17,4 @@ so herem what i am doing
 
 *** Phele 3-4 din aptitude khatma karenge 
 *** uske baad one shot 
+*** uske baad single sheet of every topic 
