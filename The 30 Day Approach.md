@@ -14,3 +14,5 @@ so herem what i am doing
 >> revise
 >>> blind fold practice of questions
 >>>> mock
+
+*** Phele 3-4 din aptitude khatma karenge 
